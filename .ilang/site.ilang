@@ -8,9 +8,9 @@
   Akamai Linode | https://www.linode.com/ | https://api.linode.com/v4/linode/types | | linode | linode | g6-nanode-1,g6-standard-1,g6-standard-2,g6-standard-3
   OVHcloud US | https://us.ovhcloud.com/ | https://us.ovhcloud.com/vps/ | | ovhcloud | ovhcloud | VPS-1,VPS-2,VPS-3,VPS-4,VPS-5,VPS-6
   Namecheap | https://www.namecheap.com/ | https://www.namecheap.com/hosting/vps/ | | namecheap | namecheap |
-  Hostinger | https://www.hostinger.com/ | https://www.hostinger.com/vps-hosting | | hostinger | hostinger |
+  Hostinger | https://www.hostinger.com/ | https://www.hostinger.com/vps-hosting | | hostinger | hostinger | KVM 1,KVM 2,KVM 4,KVM 8
   Bluehost | https://www.bluehost.com/ | https://www.bluehost.com/pricing/vps-hosting | | bluehost | bluehost |
-  Contabo | https://contabo.com/en-us/ | https://contabo.com/en-us/vps/ | | contabo | contabo |
+  Contabo | https://contabo.com/en-us/ | https://help.contabo.com/en/support/solutions/articles/103000428079-contabo-cloud-server-pricing-overview | | contabo | contabo | Cloud VPS 4,Cloud VPS 6,Cloud VPS 8,Cloud VPS 12,Cloud VPS 16,Cloud VPS 18
 
 ::MODULE{FIELDS|title:优惠字段}
   title price currency offer_url valid_until source_url fetched_at

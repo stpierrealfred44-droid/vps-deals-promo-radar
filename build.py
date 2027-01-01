@@ -147,6 +147,8 @@ class Builder:
         brand = self.config.site["brand"]
         for provider in self.config.providers:
             rows = groups[provider.slug]
+            if not rows:
+                continue
             path = f"/providers/{provider.slug}/"
             status = statuses.get(provider.slug, {})
             note = f"{len(rows)} plans with an official price." if rows else "No current price could be verified."
