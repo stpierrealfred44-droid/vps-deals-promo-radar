@@ -183,7 +183,60 @@ def ovhcloud(content, provider):
                    "basis": "Starting monthly price · taxes excluded · check term at checkout", "kind": "starting"}
 
 
-ADAPTERS = {"digitalocean": digitalocean, "linode": linode, "ovhcloud": ovhcloud}
+def hostinger(content, provider):
+    tree = Document(content).root
+    for card in tree.walk("div"):
+        if not card.has_class("h-pricing-card"):
+            continue
+        titles = [node.text() for node in card.walk() if node.has_class("h-pricing-card__title")]
+        if not titles or titles[0] not in provider.plans:
+            continue
+        current = [node for node in card.walk("span")
+                   if node.has_class("h-pricing-card__current-price")]
+        values = [node.text() for node in current[0].walk("span")
+                  if node.has_class("hw-price__value")] if current else []
+        renewal = next((node.text() for node in card.walk()
+                        if node.has_class("h-pricing-card__renewal-price")), "")
+        paid = re.search(r"Today you pay \$([\d,.]+) for (\d+) months", renewal)
+        renews = re.search(r"Renews at \$([\d,.]+)/mo for (\d+) months", renewal)
+        if len(values) != 1 or not paid or not renews:
+            continue
+        body = card.text()
+        cpu = re.search(r"\b(\d+) vCPU cores?\b", body, re.I)
+        memory = re.search(r"\b(\d+ GB) RAM\b", body, re.I)
+        storage = re.search(r"\b(\d+ GB) NVMe disk space\b", body, re.I)
+        transfer = re.search(r"\b(\d+ TB) bandwidth\b", body, re.I)
+        basis = (f"Introductory {paid.group(2)}-month prepaid term (USD {paid.group(1)} total); "
+                 f"renews at USD {renews.group(1)}/mo for {renews.group(2)} months")
+        yield {"plan": titles[0], "price": price(values[0]),
+               "cpu": f"{cpu.group(1)} vCPU" if cpu else "",
+               "memory": memory.group(1) if memory else "",
+               "storage": storage.group(1) + " NVMe" if storage else "",
+               "transfer": transfer.group(1) if transfer else "",
+               "basis": basis, "kind": "starting"}
+
+
+def contabo(content, provider):
+    tree = Document(content).root
+    for table in tree.walk("table"):
+        headers = {cell.text().casefold() for cell in table.walk("th")}
+        if not {"plan", "monthly contract"} <= headers:
+            continue
+        for row in table.walk("tr"):
+            cells = [cell.text() for cell in row.walk("td")]
+            if len(cells) < 2 or cells[0] not in provider.plans:
+                continue
+            usd = re.findall(r"\$\s*([\d,]+(?:\.\d{2})?)", cells[1])
+            if len(usd) != 1:
+                continue
+            yield {"plan": cells[0], "price": price(usd[0]), "cpu": "", "memory": "",
+                   "storage": "", "transfer": "",
+                   "basis": "Monthly contract price in USD · VAT excluded · confirm checkout price",
+                   "kind": "standard"}
+
+
+ADAPTERS = {"digitalocean": digitalocean, "linode": linode, "ovhcloud": ovhcloud,
+            "hostinger": hostinger, "contabo": contabo}
 
 
 def refresh(config, now, previous, fixture_dir=None):
