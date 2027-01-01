@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "fetched_at": "2027-01-01T10:10:58+00:00",
+  "fetched_at": "2027-01-01T10:25:54+00:00",
   "statuses": {
     "digitalocean": {
       "state": "verified",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "count": 7
     },
     "linode": {
       "state": "verified",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "count": 3
     },
     "ovhcloud": {
       "state": "verified",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "count": 4
     }
   },
@@ -34,7 +34,7 @@
       "currency": "USD",
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "changed_at": "2027-01-01T10:08:47+00:00"
     },
     {
@@ -52,7 +52,7 @@
       "currency": "USD",
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "changed_at": "2027-01-01T10:08:47+00:00"
     },
     {
@@ -70,7 +70,7 @@
       "currency": "USD",
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "changed_at": "2027-01-01T10:08:47+00:00"
     },
     {
@@ -88,7 +88,7 @@
       "currency": "USD",
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "changed_at": "2027-01-01T10:08:47+00:00"
     },
     {
@@ -106,7 +106,7 @@
       "currency": "USD",
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "changed_at": "2027-01-01T10:08:47+00:00"
     },
     {
@@ -124,7 +124,7 @@
       "currency": "USD",
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "changed_at": "2027-01-01T10:08:47+00:00"
     },
     {
@@ -142,7 +142,7 @@
       "currency": "USD",
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "changed_at": "2027-01-01T10:08:47+00:00"
     },
     {
@@ -160,7 +160,7 @@
       "currency": "USD",
       "offer_url": "https://www.linode.com/",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "changed_at": "2027-01-01T10:08:47+00:00"
     },
     {
@@ -178,7 +178,7 @@
       "currency": "USD",
       "offer_url": "https://www.linode.com/",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "changed_at": "2027-01-01T10:08:47+00:00"
     },
     {
@@ -196,7 +196,7 @@
       "currency": "USD",
       "offer_url": "https://www.linode.com/",
       "source_url": "https://api.linode.com/v4/linode/types",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "changed_at": "2027-01-01T10:08:47+00:00"
     },
     {
@@ -214,7 +214,7 @@
       "currency": "USD",
       "offer_url": "https://us.ovhcloud.com/vps/",
       "source_url": "https://us.ovhcloud.com/vps/",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "changed_at": "2027-01-01T10:10:58+00:00"
     },
     {
@@ -232,7 +232,7 @@
       "currency": "USD",
       "offer_url": "https://us.ovhcloud.com/vps/",
       "source_url": "https://us.ovhcloud.com/vps/",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "changed_at": "2027-01-01T10:10:58+00:00"
     },
     {
@@ -250,7 +250,7 @@
       "currency": "USD",
       "offer_url": "https://us.ovhcloud.com/vps/",
       "source_url": "https://us.ovhcloud.com/vps/",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "changed_at": "2027-01-01T10:10:58+00:00"
     },
     {
@@ -268,7 +268,7 @@
       "currency": "USD",
       "offer_url": "https://us.ovhcloud.com/vps/",
       "source_url": "https://us.ovhcloud.com/vps/",
-      "fetched_at": "2027-01-01T10:10:58+00:00",
+      "fetched_at": "2027-01-01T10:25:54+00:00",
       "changed_at": "2027-01-01T10:10:58+00:00"
     }
   ]
