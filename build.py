@@ -224,12 +224,12 @@ class Builder:
             body='<h1>Page not found.</h1><p><a href="/">See current VPS prices</a></p>',
             metadata='<meta name="robots" content="noindex">', compare_link=self.compare_link), encoding="utf-8")
         (self.output / "_redirects").write_text(
-            "/providers/namecheap /404.html 404\\n"
-            "/providers/namecheap/ /404.html 404\\n"
-            "/providers/namecheap/index.html /404.html 404\\n"
-            "/providers/bluehost /404.html 404\\n"
-            "/providers/bluehost/ /404.html 404\\n"
-            "/providers/bluehost/index.html /404.html 404\\n",
+            "/providers/namecheap /404.html 404\n"
+            "/providers/namecheap/ /404.html 404\n"
+            "/providers/namecheap/index.html /404.html 404\n"
+            "/providers/bluehost /404.html 404\n"
+            "/providers/bluehost/ /404.html 404\n"
+            "/providers/bluehost/index.html /404.html 404\n",
             encoding="utf-8",
         )
         print(f"Built {len(self.pages)} pages with {len(offers)} verified listings")
