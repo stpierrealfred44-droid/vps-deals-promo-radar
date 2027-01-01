@@ -1,0 +1,23 @@
+::ILANG
+[TYPE:config][PROJECT:vps-deals][LANG:zh]
+
+::STATE{@SITE, brand:VPS Deals, niche:VPS hosting, domain:, base_url:, locale:en-US, currency:USD, user_agent:VPSDealsRadar/1.0}
+
+::MODULE{PROVIDERS|title:官方厂商数据}
+  DigitalOcean | https://www.digitalocean.com/ | https://www.digitalocean.com/pricing/droplets | | digitalocean | digitalocean | Basic Droplets
+  Akamai Linode | https://www.linode.com/ | https://api.linode.com/v4/linode/types | | linode | linode | g6-nanode-1,g6-standard-1,g6-standard-2,g6-standard-3
+  OVHcloud US | https://us.ovhcloud.com/ | https://us.ovhcloud.com/vps/ | | ovhcloud | ovhcloud | VPS-1,VPS-2,VPS-3,VPS-4,VPS-5,VPS-6
+
+::MODULE{FIELDS|title:优惠字段}
+  title price currency offer_url valid_until source_url fetched_at
+
+::MODULE{RENDER|title:页面配置}
+  compare: true
+  max_age_hours: 48
+  interval_hours: 6
+  cron: 17 */6 * * *
+  base_url_env: SITE_URL
+
+::RULE{抓不到 price⇒无价格字段 无价格结构化数据}
+::RULE{valid_until 已过⇒下架}
+::BOUNDARY{never:编优惠 编价格 编佣金 绕反爬|scope:permanent}

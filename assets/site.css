@@ -1,0 +1,58 @@
+:root {color-scheme:light;--paper:#f6f6ef;--white:#fff;--ink:#142a22;--muted:#4c5f56;--line:#cbd6cd;--accent:#164d3c;--mint:#e4f4e8;--tag:#38574a}
+* {box-sizing:border-box}
+html {scroll-padding-top:1rem}
+body {margin:0;color:var(--ink);background:var(--paper);font:1rem/1.6 system-ui,sans-serif}
+a {color:var(--accent);text-underline-offset:.2em}
+a:hover {text-decoration-thickness:.15em}
+:focus-visible {outline:3px solid #14583d;outline-offset:4px}
+.skip {position:absolute;top:.5rem;left:.5rem;transform:translateY(-160%);background:#fff;padding:.5rem;z-index:2}
+.skip:focus {transform:none}
+.wrap {width:min(74rem,calc(100% - 3rem));margin-inline:auto}
+.masthead {border-bottom:1px solid var(--line);background:var(--white)}
+.bar {min-height:4.4rem;display:flex;justify-content:space-between;align-items:center;gap:.8rem 2rem;padding-block:.5rem}
+.brand {display:inline-flex;align-items:center;gap:.6rem;color:var(--ink);font-size:1.2rem;font-weight:820;text-decoration:none}
+nav {display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}
+nav a {font-size:.92rem;font-weight:650;text-decoration:none;min-height:2.75rem;display:inline-flex;align-items:center}
+h1,h2,h3,p {margin:0}
+h1 {max-width:16ch;margin-top:.45rem;line-height:1.03;font-size:clamp(2.45rem,6.3vw,5.2rem);letter-spacing:-.071em;text-wrap:balance}
+h2 {font-size:clamp(1.72rem,3vw,2.5rem);line-height:1.13;letter-spacing:-.043em;text-wrap:balance}
+h3 {font-size:1.16rem;line-height:1.28}
+.hero {padding:clamp(2.4rem,6vw,5.4rem) 0 2.1rem}
+.subhero {padding:1.4rem 0 2.25rem}
+.subhero h1 {font-size:clamp(2.15rem,5vw,3.9rem);max-width:22ch}
+.tag {color:var(--tag);font-size:.74rem;letter-spacing:.15em;font-weight:750}
+.intro {font-size:clamp(1.1rem,2vw,1.35rem);max-width:46ch;margin-top:1rem;color:var(--muted)}
+.snapshot {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;padding:1.1rem clamp(1rem,4vw,2rem);margin:2rem 0 0;background:var(--mint);border:1px solid var(--line);border-radius:.38rem}
+dt {color:var(--muted);font-size:.83rem}
+dd {margin:0;font-size:1.5rem;font-weight:750;font-variant-numeric:tabular-nums}
+.date {font-size:1rem;padding-top:.35rem}
+.section-head {display:flex;align-items:end;justify-content:space-between;gap:1rem;margin:1.1rem 0 1rem}
+.section-head a {display:inline-flex;align-items:center;min-height:2.75rem}
+.plans {margin:1rem 0 3.2rem;list-style:none;padding:0;border:1px solid var(--line);border-radius:.5rem;background:var(--white)}
+.plan {display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:.45rem 1.4rem;padding:1.12rem clamp(.75rem,3vw,1.55rem);align-items:center}
+.plan + .plan {border-top:1px solid var(--line)}
+.plan p {font-size:.88rem;color:var(--muted)}
+.plan a {font-weight:720}
+.plan strong {display:block;font-size:1.3rem;font-variant-numeric:tabular-nums}
+.plan .label {color:var(--tag);font-size:.8rem}
+.grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.provider {background:var(--white);border:1px solid var(--line);border-radius:.55rem;padding:1.2rem}
+.provider p {margin-top:.45rem}
+.breadcrumb {padding-top:1.4rem;color:var(--muted);font-size:.91rem;overflow-wrap:anywhere}
+.button {display:inline-flex;align-items:center;min-height:2.8rem;border-radius:.35rem;background:var(--accent);color:#fff;padding:.6rem .95rem;font-weight:700;text-decoration:none;margin:1.2rem .55rem 0 0}
+.price-value {margin-top:.75rem;font-size:1.7rem;font-weight:790}
+.fine {font-size:.92rem;color:var(--muted);margin-top:1rem;max-width:62ch}
+.reading {max-width:66ch}.reading h2 {margin-top:1.45rem}.reading p {margin-top:.5rem}
+footer.wrap {margin-top:3.3rem;padding:1.8rem 0 2.15rem;border-top:1px solid var(--line);color:var(--muted);font-size:.93rem}
+footer p {margin-block:.55rem}
+@media (max-width: 690px) {
+  .wrap {width:calc(100% - 2rem)}
+  .bar {align-items:start;flex-direction:column;gap:0;padding-block:.65rem .15rem}
+  nav {gap:.4rem 1rem}
+  .plan {grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:start;gap:.4rem .65rem}
+  .plan .spec {grid-column:1/-1}
+  .grid {grid-template-columns:1fr}
+  .snapshot {gap:.5rem;padding:.85rem}
+  .date {font-size:.84rem}
+}
+@media (max-width:350px) {.wrap {width:calc(100% - 1.5rem)}.section-head {align-items:start;flex-direction:column;gap:.15rem}}
