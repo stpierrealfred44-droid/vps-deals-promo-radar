@@ -2,7 +2,7 @@
 
 VPS Deals compares verifiable U.S. virtual server prices in USD. Each listing links to a provider’s official price source and explains its billing basis. It starts with DigitalOcean, Akamai Linode, and OVHcloud US.
 
-The live base URL is recorded in [.ilang/site.ilang](.ilang/site.ilang) after Cloudflare assigns the actual hostname. The builder uses that verified address in public metadata, canonical links, robots.txt, and the sitemap.
+The public site is [VPS Deals](https://vps-deals-promo-radar-58j.pages.dev/). The assigned Cloudflare Pages address is recorded in [.ilang/site.ilang](.ilang/site.ilang) and used in canonical links, robots.txt, and the sitemap.
 
 ## Run
 
