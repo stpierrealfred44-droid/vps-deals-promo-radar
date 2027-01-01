@@ -1,7 +1,7 @@
 ::ILANG
 [TYPE:config][PROJECT:vps-deals][LANG:zh]
 
-::STATE{@SITE, brand:VPS Deals, niche:VPS hosting, domain:vps-deals-promo-radar-58j.pages.dev, base_url:https://vps-deals-promo-radar-58j.pages.dev, locale:en-US, currency:USD, user_agent:VPSDealsRadar/1.0}
+::STATE{@SITE, brand:VPS Deals, niche:VPS hosting, domain:vps-deals.com, base_url:https://vps-deals.com, locale:en-US, currency:USD, user_agent:VPSDealsRadar/1.0}
 
 ::MODULE{PROVIDERS|title:官方厂商数据}
   DigitalOcean | https://www.digitalocean.com/ | https://www.digitalocean.com/pricing/droplets | | digitalocean | digitalocean | Basic Droplets

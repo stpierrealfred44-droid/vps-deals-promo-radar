@@ -2,7 +2,7 @@
 
 VPS Deals compares verifiable U.S. virtual server prices in USD. Each listing links to a provider’s official price source and explains its billing basis. It starts with DigitalOcean, Akamai Linode, and OVHcloud US.
 
-The public site is [VPS Deals](https://vps-deals-promo-radar-58j.pages.dev/). The assigned Cloudflare Pages address is recorded in [.ilang/site.ilang](.ilang/site.ilang) and used in canonical links, robots.txt, and the sitemap.
+The primary site is [VPS Deals](https://vps-deals.com/). The original Cloudflare Pages address remains available at [vps-deals-promo-radar-58j.pages.dev](https://vps-deals-promo-radar-58j.pages.dev/). The primary origin is recorded in [.ilang/site.ilang](.ilang/site.ilang) and used in canonical links, robots.txt, and the sitemap.
 
 ## Run
 
@@ -17,7 +17,7 @@ python build.py
 
 ## Deploy
 
-Connect the public repository to a Cloudflare Pages **Git** project. Set production branch `main`, build command `python3 build.py`, and output directory `site`. Read the actual assigned origin from Pages, set both `domain` and `base_url` in the configuration, and let the next push build the public version. Verify the canonical and sitemap against that assigned hostname. Keep the deployment credential outside the project.
+Connect the public repository to a Cloudflare Pages **Git** project. Set production branch `main`, build command `python3 build.py`, and output directory `site`. Set `domain` and `base_url` to the production origin in the I-Lang configuration, then verify canonical URLs and the sitemap against the custom domain. Keep the deployment credential outside the project.
 
 The GitHub Actions workflow starts at minute 17 every six hours in UTC, supports manual dispatch, and uses GitHub’s built-in CI token to commit the fresh dataset. The generated Pages copy is rebuilt from that commit. There is no visitor-side inference or provider API key. The cron setting in the I-Lang config is checked against the workflow to prevent the two schedules from drifting. The site applies a 48-hour freshness cutoff when a build runs. Monitor scheduled runs because GitHub can disable schedules on inactive public repositories and an already deployed static copy does not change while builds are paused.
 
